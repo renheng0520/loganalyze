@@ -1,0 +1,42 @@
+{
+  "总请求数": 13419,
+  "HTTP状态码分布": {
+    "200": 13312,
+    "403": 104,
+    "404": 3
+  },
+  "缓存命中情况": {
+    "miss_first": 12965,
+    "hit_first": 454
+  },
+  "热门URL": {
+    "/mz/568d0b2a08b3f6e600096831_lhd.m3u8?txSecret=e0d444eb00964e26e1f41f44197249d0&txTime=68EF8786": 711,
+    "/mz/10762b9d1b0fecef00096833.m3u8?txSecret=0166ab57e93d464aeacd7454befc236f&txTime=68EF9300": 706,
+    "/norecord/8591d6c815d68f3800096826.m3u8?txSecret=6c193c3c3959db73c0a0c57aa765d10b&txTime=68EF67AB": 578,
+    "/mz/568d0b2a08b3f6e600096831_lsd.m3u8?txSecret=c64e65b277ee90ca2a48f1b667cccf5e&txTime=68EF86F6": 506,
+    "/mz/568d0b2a08b3f6e600096831_lhd.m3u8?txSecret=15a2200a21a6fc05d913e75477c77ce5&txTime=68EF91AF": 472,
+    "/norecord/8591d6c815d68f3800096826.m3u8?txSecret=260cdb5aa15e531bb0c032157fdc341a&txTime=68EF5C46": 414,
+    "/norecord/8591d6c815d68f3800096826.m3u8?txSecret=79168f32744c2ca10f0917e983d7b7e1&txTime=68EF62B9": 319,
+    "/norecord/d05093ea54599c0000096832.m3u8?txSecret=12d649ce0f1497ba18cc69e523560146&txTime=68EF8C34": 319,
+    "/mz/568d0b2a08b3f6e600096831_lhd.m3u8?txSecret=5882b416ec71c99ebc8f3c2df0601924&txTime=68EF8F6A": 268,
+    "/mz/568d0b2a08b3f6e600096831_lhd.m3u8?txSecret=4ff08039ebffd90f07d482fa6f9e12ef&txTime=68EF91B6": 266,
+    "/mz/568d0b2a08b3f6e600096831_lhd.m3u8?txSecret=597f2d3ecb734d08ba4cab8506e9598a&txTime=68EF945D": 190,
+    "/mz/568d0b2a08b3f6e600096831_lhd.m3u8?txSecret=05b7dc6f2710355129592b0e1fe86e4e&txTime=68EF8D29": 185,
+    "/mz/568d0b2a08b3f6e600096831_lhd.m3u8?txSecret=7e619764e0b3a639dbb6fe8d965e0574&txTime=68EF900A": 177,
+    "/mz/5cc7ae9c73d8d4f800096834.m3u8?txSecret=7c47dd2a0cc279450309bf96203c31ff&txTime=68EF9F9B": 165,
+    "/mz/568d0b2a08b3f6e600096831_lsd.m3u8?txSecret=26d91ffc3967109fa5be69edbaca2b98&txTime=68EF8786": 152,
+    "/mz/d05630fe4387b2d300096823.m3u8?txSecret=c7c2a39a7498f293d14f4683c7c78f83&txTime=68EF499D": 150,
+    "/mz/568d0b2a08b3f6e600096831_lld.m3u8?txSecret=9c19f4d29ca0eed133c799fdbb18b0fa&txTime=68EF86F6": 149,
+    "/norecord/d05093ea54599c0000096832.m3u8?txSecret=125fa5531240e175840ccf0d27ed7ea8&txTime=68EF8415": 143,
+    "/norecord/d05093ea54599c0000096832.m3u8?txSecret=137b57a797604f82fbfcb8bb3dbd5f66&txTime=68EF86FA": 99,
+    "/mz/568d0b2a08b3f6e600096831_lhd.m3u8?txSecret=4871a9a2171b167bfdd4a32f67682e47&txTime=68EF86F6": 94
+  },
+  "客户端IP分布": {
+    "114.244.128.95": 13388,
+    "223.104.44.13": 31
+  },
+  "省份分布": {
+    "1": 13419
+  },
+  "生成时间": "2025-10-20 19:50:20"
+}
